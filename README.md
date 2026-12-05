@@ -71,6 +71,7 @@ Timeline(cube, start, [Segment("centers", c_moves, speed=6), Segment("3x3", m3, 
 | solver | module | what it does |
 |---|---|---|
 | `CommutatorSolver` | [`solvers/commutator/`](solvers/commutator/README.md) | any n, any scramble: places one piece at a time with pure 3-cycle commutators; ~6n² moves |
+| `ReductionSolver` | [`solvers/reduction/`](solvers/reduction/README.md) | any n: reduce to a 3×3 (solve centres, pair edges, fix parity), then finish with Kociemba. Needs the `reduction` extra (`pip install -e .[reduction]`) for the `kociemba` package |
 
 ```python
 from solvers.commutator import CommutatorSolver

@@ -12,6 +12,7 @@ dependencies = ["numpy"]
 [project.optional-dependencies]
 dev = ["pytest"]
 viz = ["open3d==0.20.0", "tqdm"]
+reduction = ["kociemba"]  # the reduction solver finishes the reduced 3x3 with Kociemba
 
 [tool.setuptools.packages.find]
 include = ["nxncube*", "solvers*"]
